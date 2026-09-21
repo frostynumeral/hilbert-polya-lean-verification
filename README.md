@@ -95,4 +95,4 @@ Environment used: **Lean 4.34.0** (`leanprover/lean4:v4.34.0`),
 
 ## License
 
-Code: MIT (adjust as you wish). This project depends on Mathlib (Apache-2.0).
+Code: MIT (see `LICENSE`). This project depends on Mathlib (Apache-2.0).
