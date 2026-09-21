@@ -1,0 +1,25 @@
+✖ [3204/3205] Building RiemannVerification (1.8s)
+trace: .> LEAN_PATH=/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/packages/Cli/.lake/build/lib/lean:/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/packages/batteries/.lake/build/lib/lean:/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/packages/Qq/.lake/build/lib/lean:/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/packages/aesop/.lake/build/lib/lean:/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/packages/proofwidgets/.lake/build/lib/lean:/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/packages/importGraph/.lake/build/lib/lean:/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/packages/plausible/.lake/build/lib/lean:/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/packages/mathlib/.lake/build/lib/lean:/home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/build/lib/lean /home/adam/Documents/Matek/hilbert-polya-lean-verification/.elan/toolchains/leanprover--lean4---v4.34.0/bin/lean /home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/RiemannVerification.lean -o /home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/build/lib/lean/RiemannVerification.olean -i /home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/build/lib/lean/RiemannVerification.ilean -c /home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/build/ir/RiemannVerification.c --setup /home/adam/Documents/Matek/hilbert-polya-lean-verification/lean-verify/.lake/build/ir/RiemannVerification.setup.json --json
+error: RiemannVerification.lean:34:41: Function expected at
+  conj
+but this term has type
+  ?m.1
+
+Note: Expected a function because this term is being applied to the argument
+  z
+
+Hint: The identifier `conj` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.
+error: RiemannVerification.lean:36:2: `simp` made no progress
+error: RiemannVerification.lean:44:37: unexpected token 'λ'; expected '_' or identifier
+error: RiemannVerification.lean:62:7: unexpected token 'λ'; expected '_' or identifier
+error: RiemannVerification.lean:75:44: unexpected token 'λ'; expected '⟩'
+info: RiemannVerification.lean:83:0: 'RiemannProofBlueprint.im_eq_zero_of_conj_eq' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: RiemannVerification.lean:84:14: Unknown constant `RiemannProofBlueprint.conj_eq_of_hermitian_relation`
+info: RiemannVerification.lean:85:0: 'RiemannProofBlueprint.riemann_hypothesis_from_spectral_bridge' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+error: RiemannVerification.lean:86:7: Unknown identifier `RiemannProofBlueprint.HilbertPolyaSpectralBridge`
+Some required targets logged failures:
+- RiemannVerification
+error: build failed

@@ -1,0 +1,18 @@
+ℹ [3204/3210] Replayed RiemannFixed
+info: RiemannFixed.lean:61:0: 'RiemannProofBlueprint.im_eq_zero_of_conj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RiemannFixed.lean:62:0: 'RiemannProofBlueprint.conj_eq_of_hermitian_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RiemannFixed.lean:63:0: 'RiemannProofBlueprint.riemann_hypothesis_from_spectral_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3207/3210] Built SpectralReduction (2.1s)
+info: SpectralReduction.lean:85:0: 'RiemannProofBlueprint.eigenvalue_conj_eq_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralReduction.lean:86:0: 'RiemannProofBlueprint.riemann_hypothesis_from_selfadjoint_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: SpectralReduction.lean:87:0: 'RiemannProofBlueprint.not_symmetric_mul_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3209/3210] Built SpectralReductionUnbounded (2.1s)
+info: SpectralReductionUnbounded.lean:74:0: 'RiemannProofBlueprint.eigenvalue_conj_eq_self_unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralReductionUnbounded.lean:75:0: 'RiemannProofBlueprint.riemann_hypothesis_from_unbounded_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (3210 jobs).

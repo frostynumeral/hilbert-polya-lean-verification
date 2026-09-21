@@ -1,0 +1,30 @@
+ℹ [3203/3300] Replayed RiemannFixed
+info: RiemannFixed.lean:61:0: 'RiemannProofBlueprint.im_eq_zero_of_conj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RiemannFixed.lean:62:0: 'RiemannProofBlueprint.conj_eq_of_hermitian_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RiemannFixed.lean:63:0: 'RiemannProofBlueprint.riemann_hypothesis_from_spectral_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3204/3300] Replayed BridgeEquivFixed
+info: BridgeEquivFixed.lean:32:0: 'RiemannProofBlueprint.nonempty_bridge_of_riemann_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BridgeEquivFixed.lean:33:0: 'RiemannProofBlueprint.bridge_iff_riemann_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3205/3300] Replayed SpectralReduction
+info: SpectralReduction.lean:85:0: 'RiemannProofBlueprint.eigenvalue_conj_eq_self' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SpectralReduction.lean:86:0: 'RiemannProofBlueprint.riemann_hypothesis_from_selfadjoint_realization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: SpectralReduction.lean:87:0: 'RiemannProofBlueprint.not_symmetric_mul_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3206/3300] Replayed ExistentialReverse
+info: ExistentialReverse.lean:238:0: 'RiemannProofBlueprint.preCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExistentialReverse.lean:239:0: 'RiemannProofBlueprint.diagonalOp_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ExistentialReverse.lean:240:0: 'RiemannProofBlueprint.nonempty_realization_of_riemann_hypothesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: ExistentialReverse.lean:241:0: 'RiemannProofBlueprint.realization_iff_riemann_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3645/3646] Built RiemannHypothesisBridge (1.9s)
+info: RiemannHypothesisBridge.lean:85:0: 'RiemannProofBlueprint.riemannZeta_ne_zero_of_re_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RiemannHypothesisBridge.lean:86:0: 'RiemannProofBlueprint.riemannHypothesis_iff_mathlib' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RiemannHypothesisBridge.lean:87:0: 'RiemannProofBlueprint.realization_iff_mathlib_riemannHypothesis' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: RiemannHypothesisBridge.lean:88:0: 'RiemannProofBlueprint.bridge_iff_mathlib_riemannHypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3646 jobs).

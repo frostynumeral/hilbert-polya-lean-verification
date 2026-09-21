@@ -1,0 +1,10 @@
+ℹ [3204/3207] Built RiemannFixed (1.0s)
+info: RiemannFixed.lean:61:0: 'RiemannProofBlueprint.im_eq_zero_of_conj_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RiemannFixed.lean:62:0: 'RiemannProofBlueprint.conj_eq_of_hermitian_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: RiemannFixed.lean:63:0: 'RiemannProofBlueprint.riemann_hypothesis_from_spectral_bridge' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [3206/3207] Built BridgeEquivFixed (1.8s)
+info: BridgeEquivFixed.lean:32:0: 'RiemannProofBlueprint.nonempty_bridge_of_riemann_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BridgeEquivFixed.lean:33:0: 'RiemannProofBlueprint.bridge_iff_riemann_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3207 jobs).
