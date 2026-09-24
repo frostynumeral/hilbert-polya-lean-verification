@@ -93,6 +93,8 @@ Environment used: **Lean 4.34.0** (`leanprover/lean4:v4.34.0`),
   show is that *this* abstract existence hypothesis carries no information beyond RH;
   the open content is identifying a **concrete arithmetic** Hilbert–Pólya operator.
 
+## Status: Completed / Educational Formalization Experiment.
+
 ## License
 
 Code: MIT (see `LICENSE`). This project depends on Mathlib (Apache-2.0).
